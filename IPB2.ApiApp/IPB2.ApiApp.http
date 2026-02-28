@@ -1,0 +1,6 @@
+@IPB2.ApiApp_HostAddress = http://localhost:5209
+
+GET {{IPB2.ApiApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
